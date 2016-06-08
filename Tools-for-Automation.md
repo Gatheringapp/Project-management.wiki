@@ -1,5 +1,3 @@
-## Tools for Automation 
-
 Continuous delivery takes automation from source control all the way through production. There are various tools that help accomplish all or part of this process. These tools are part of the deployment pipeline which includes continuous delivery. The types of tools that execute various parts of the process include: continuous Integration, application release automation, build automation, application lifecycle management.
 
 Below are the steps that will be carried out to set up the tools:
