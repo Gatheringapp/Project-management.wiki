@@ -9,12 +9,12 @@ Developers used to a long cycle time may need to change their mindset when worki
 
 ### Benefits of Continuous Delivery
 
-* Accelerated Time to Market: CD lets an organization deliver the business value inherent in new software releases to customers more quickly. This capability helps the company stay a step ahead of the competition.
-* Building the Right Product: Frequent releases let the application development teams obtain user feedback more quickly. This lets them work on only the useful features. If they find that a feature isn’t useful, they spend no further effort on it. This helps them build the right product.
-* Improved Productivity and Efficiency: Significant time savings for developers, testers, operations engineers, etc. through automation.
-* Reliable Releases: The risks associated with a release have significantly decreased, and the release process has become more reliable. With CD, the deployment process and scripts are tested repeatedly before deployment to production. So, most errors in the deployment process and scripts have already been discovered. With more frequent releases, the number of code changes in each release decreases. This makes finding and fixing any problems that do occur easier, reducing the time in which they have an impact.
-* Improved Product Quality: The number of open bugs and production incidents has decreased significantly.
-* Improved Customer Satisfaction: A higher level of customer satisfaction is achieved.
+* **Accelerated Time to Market:** CD lets an organization deliver the business value inherent in new software releases to customers more quickly. This capability helps the company stay a step ahead of the competition.
+* **Building the Right Product:** Frequent releases let the application development teams obtain user feedback more quickly. This lets them work on only the useful features. If they find that a feature isn’t useful, they spend no further effort on it. This helps them build the right product.
+* **Improved Productivity and Efficiency:** Significant time savings for developers, testers, operations engineers, etc. through automation.
+* **Reliable Releases:** The risks associated with a release have significantly decreased, and the release process has become more reliable. With CD, the deployment process and scripts are tested repeatedly before deployment to production. So, most errors in the deployment process and scripts have already been discovered. With more frequent releases, the number of code changes in each release decreases. This makes finding and fixing any problems that do occur easier, reducing the time in which they have an impact.
+* **Improved Product Quality:** The number of open bugs and production incidents has decreased significantly.
+* **Improved Customer Satisfaction:** A higher level of customer satisfaction is achieved.
 
 ### How Does Continuous Delivery Work?
 
