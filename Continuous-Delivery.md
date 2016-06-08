@@ -25,9 +25,13 @@ Deployment Pipeline:
 
 ![Continuous Delivery](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Continuous_Delivery_process_diagram.svg/731px-Continuous_Delivery_process_diagram.svg.png)
 
-### Implementation of Continuous Delivery
+# Implementation of Continuous Delivery
+
+## Step 1: Architecturally Significant Requirements 
 
 To practice continuous delivery effectively, software applications have to meet a set of Architecturally Significant Requirements (ASRs) such as deployability, modifiability, and testability. These ASRs require a high priority and cannot be traded off lightly anymore.
+
+## Step 2: Tools for Automation 
 
 Continuous delivery takes automation from source control all the way through production. There are various tools that help accomplish all or part of this process. These tools are part of the deployment pipeline which includes continuous delivery. The types of tools that execute various parts of the process include: continuous Integration, application release automation, build automation, application lifecycle management.
 
