@@ -7,8 +7,6 @@ Continuous Integration is a software development practice where members of a tea
 
 Developers used to a long cycle time may need to change their mindset when working in a CD environment. It is important to understand that any code commit may be released to customers at any point. Patterns such as feature toggles can be very useful for committing code early which is not yet ready for use by end users.
 
-![Continuous Delivery](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Continuous_Delivery_process_diagram.svg/731px-Continuous_Delivery_process_diagram.svg.png)
-
 ### Benefits of Continuous Delivery
 * There is no need to make changes to the source code of the site or it’s templates to add a JavaScript tag.
 * You can keep track of and organise tags to avoid duplication and mistakes.
@@ -24,6 +22,8 @@ Deployment Pipeline:
 * **Visibility** - All aspects of the delivery system including building, deploying, testing, and releasing are visible to every member of the team to promote collaboration.
 * **Feedback** - Team members learn of problems as soon as possible when they occur so that they are able to fix them as quickly as possible.
 * **Continually deploy** - Through a fully automated process, you can deploy and release any version of the software to any environment.
+
+![Continuous Delivery](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Continuous_Delivery_process_diagram.svg/731px-Continuous_Delivery_process_diagram.svg.png)
 
 ### Implementation of Continuous Delivery
 
