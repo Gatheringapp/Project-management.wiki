@@ -1,3 +1,0 @@
-Implementing Continuous Delivery
-
-s
