@@ -16,7 +16,7 @@ Developers used to a long cycle time may need to change their mindset when worki
 
 ### How Does Continuous Delivery Work?
 
-Continuous delivery is enabled through the deployment pipeline. The purpose of the deployment pipeline has three components: visibility, feedback, and continually deploy.[9]
+Continuous delivery is enabled through the deployment pipeline. The purpose of the deployment pipeline has three components: visibility, feedback, and continually deploy.
 
 Deployment Pipeline:
 * **Visibility** - All aspects of the delivery system including building, deploying, testing, and releasing are visible to every member of the team to promote collaboration.
@@ -27,12 +27,14 @@ Deployment Pipeline:
 
 ### Implementation of Continuous Delivery
 
-Continuous delivery takes automation from source control all the way through production. There are various tools that help accomplish all or part of this process.[10] These tools are part of the deployment pipeline which includes continuous delivery. The types of tools that execute various parts of the process include: continuous Integration, application release automation, build automation, application lifecycle management.
+To practice continuous delivery effectively, software applications have to meet a set of Architecturally Significant Requirements (ASRs) such as deployability, modifiability, and testability. These ASRs require a high priority and cannot be traded off lightly anymore.
+
+Continuous delivery takes automation from source control all the way through production. There are various tools that help accomplish all or part of this process. These tools are part of the deployment pipeline which includes continuous delivery. The types of tools that execute various parts of the process include: continuous Integration, application release automation, build automation, application lifecycle management.
 
 Below are the steps that will be carried out to set up the tools:
 
+1. Writing Architecturally Significant Requirements (ASRs)
 1. Bamboo installation and initial setup 
-1. Google Analytics pageview tracking tag and migration 
 1. Google Analytics standard ecommerce tracking 
 1. Google Analytics event tracking 
 1. Custom scroll tracking tag 
