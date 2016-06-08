@@ -8,11 +8,13 @@ Continuous Integration is a software development practice where members of a tea
 Developers used to a long cycle time may need to change their mindset when working in a CD environment. It is important to understand that any code commit may be released to customers at any point. Patterns such as feature toggles can be very useful for committing code early which is not yet ready for use by end users.
 
 ### Benefits of Continuous Delivery
-* There is no need to make changes to the source code of the site or it’s templates to add a JavaScript tag.
-* You can keep track of and organise tags to avoid duplication and mistakes.
-* There is built-in debugging, testing and preview tools to make sure the tags you are adding do not adversely affect the site.
-* You can use version control to keep track of changes and roll back changes if necessary.
-* There are multiple levels of permissions to view, edit and publish tags.
+
+* Accelerated Time to Market: CD lets an organization deliver the business value inherent in new software releases to customers more quickly. This capability helps the company stay a step ahead of the competition.
+* Building the Right Product: Frequent releases let the application development teams obtain user feedback more quickly. This lets them work on only the useful features. If they find that a feature isn’t useful, they spend no further effort on it. This helps them build the right product.
+* Improved Productivity and Efficiency: Significant time savings for developers, testers, operations engineers, etc. through automation.
+* Reliable Releases: The risks associated with a release have significantly decreased, and the release process has become more reliable. With CD, the deployment process and scripts are tested repeatedly before deployment to production. So, most errors in the deployment process and scripts have already been discovered. With more frequent releases, the number of code changes in each release decreases. This makes finding and fixing any problems that do occur easier, reducing the time in which they have an impact.
+* Improved Product Quality: The number of open bugs and production incidents has decreased significantly.
+* Improved Customer Satisfaction: A higher level of customer satisfaction is achieved.
 
 ### How Does Continuous Delivery Work?
 
