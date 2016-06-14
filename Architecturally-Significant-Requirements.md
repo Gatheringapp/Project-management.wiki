@@ -1,17 +1,12 @@
-Requirements are likely to be Architecturally Significant if they:- 
-* has wide impact
-* targets trade-off points
-* is strict (constraining, limiting, non-negotiable)
-* assumption breaking
-* difficult to achieve
-* specifies a software system’s quality attributes
-* refers to a software system’s core features
-* imposes constraints on a software system
-* defines the environment in which the software system will run
+Deciding whether a specific requirement is architecturally significant is often a matter of judgment. The selection of requirements that are considered "architecturally significant" is driven by several key factors:
 
-## Writing Architecturally Significant Requirements
+* The benefit of the requirement to stakeholders: critical, important, or useful.
+* The architectural impact of the requirement: none, extends, or modifies. There may be critical requirements that have little or no impact on the architecture and low-benefit requirements that have a big impact. Low-benefit requirements with big architectural impacts should be reviewed by the project manager for possible removal from the scope of the project.
+* The risks to be mitigated: performance, availability of a product, and suitability of a component.
+* The completion of the coverage of the architecture.
+* Other tactical objectives or constraints, such as demonstration to the user, and so on.
 
-**Example**
+### Example
 * The system must record every modification to customer records for audit purposes.
 * The system must respond within 5 seconds.
 * The system must deploy on Microsoft Windows XP and Linux.
