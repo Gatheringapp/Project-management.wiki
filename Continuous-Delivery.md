@@ -28,10 +28,3 @@ Deployment Pipeline:
 * **Continually deploy** - Through a fully automated process, you can deploy and release any version of the software to any environment.
 
 ![Continuous Delivery](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Continuous_Delivery_process_diagram.svg/731px-Continuous_Delivery_process_diagram.svg.png)
-
-### 5 Steps to Continuous Delivery
-* **Source code repository** 
-* **Build automation** 
-* **CI Server setup** 
-* **Automated Deployment** 
-* **Automated Tests** 
