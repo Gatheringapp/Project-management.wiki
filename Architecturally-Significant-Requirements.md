@@ -11,6 +11,13 @@ Requirements are likely to be Architecturally Significant if they:-
 
 ## Writing Architecturally Significant Requirements
 
+**Example**
+* The system must record every modification to customer records for audit purposes.
+* The system must respond within 5 seconds.
+* The system must deploy on Microsoft Windows XP and Linux.
+* The system must encrypt all network traffic.
+* The ATM system must dispense cash on demand to validated account holders with sufficient cleared funds.
+
 ### Deployability
 
 ### Modifiability
